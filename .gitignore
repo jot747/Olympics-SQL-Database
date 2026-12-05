@@ -1,0 +1,14 @@
+# Java build output
+*.class
+bin/
+out/
+target/
+
+# Local config (keep database credentials out of git)
+*.properties
+.env
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
